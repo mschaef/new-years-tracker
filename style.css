@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  padding: 1.5rem 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.4;
+  color: #222;
+  background: #fff;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+#current {
+  margin: 1.5rem 0;
+  padding: 1.5rem 1rem;
+  border: 2px solid #222;
+  text-align: center;
+}
+
+#current p {
+  margin: 0;
+}
+
+#current-places {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+#countdown {
+  font-size: 3.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.locales {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.locales li {
+  display: flex;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid #ddd;
+}
+
+.locales time {
+  flex: 0 0 8.5rem;
+  color: #555;
+}
+
+footer {
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  color: #555;
+}

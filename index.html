@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Year's Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>New Year's Eve Around the World</h1>
+
+    <section id="previous-section">
+      <h2>Already celebrating</h2>
+      <ol id="previous" class="locales"></ol>
+    </section>
+
+    <section id="current">
+      <h2 id="current-label"></h2>
+      <p id="current-places"></p>
+      <p id="countdown" role="timer"></p>
+      <p id="current-time"></p>
+    </section>
+
+    <section id="upcoming-section">
+      <h2>Coming up</h2>
+      <ol id="upcoming" class="locales"></ol>
+    </section>
+
+    <footer>Times shown in your time zone: <span id="time-zone"></span></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
